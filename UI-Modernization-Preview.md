@@ -24,3 +24,13 @@ Ratings depend on available TMDB and MDBList data. TheReviewMonk is pending veri
 - Use the sidebar to switch destinations. Press Right to return to that destination's content. Reopening Live TV keeps its channels or guide view.
 - In Movies or Series, **See all** opens the shelf as a grid. Back returns to the shelf. Use **Apply** to commit a filter draft and **Cancel** to discard it.
 - In playback, Back first closes an open overlay or controls. With overlays closed, a single press leaves the player. Open **Channels** during live playback for **Previous channel** when it is available.
+
+## Home on TV and phone
+
+These captures come from the [1.0.254 emulator tests](https://github.com/ghoshs89/TV-Relay/actions/runs/48985145838). The demo library uses generated artwork and sample scores.
+
+![TV Home with remaining time and ratings](Home-254-tv.jpg)
+
+[View the phone Home capture](https://github.com/ghoshs89/TV-Relay/wiki/Home-254-phone.jpg)
+
+![Phone Home carousel and Continue watching](Home-254-phone.jpg)
