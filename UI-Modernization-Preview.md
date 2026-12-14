@@ -27,10 +27,10 @@ Ratings depend on available TMDB and MDBList data. TheReviewMonk is pending veri
 
 ## Home on TV and phone
 
-These captures come from the [1.0.254 emulator tests](https://github.com/ghoshs89/TV-Relay/actions/runs/48985145838). The demo library uses generated artwork and sample scores.
+These captures come from the [emulator run for the navigation prerelease](https://github.com/ghoshs89/TV-Relay/actions/runs/49291887325). The demo library uses generated artwork and sample scores.
 
-![TV Home with remaining time and ratings](Home-254-tv.jpg)
+![TV Home with remaining time and ratings](Home-prerelease-tv.jpg)
 
-[View the phone Home capture](https://github.com/ghoshs89/TV-Relay/wiki/Home-254-phone.jpg)
+[View the phone Home capture](https://github.com/ghoshs89/TV-Relay/wiki/Home-prerelease-phone.jpg)
 
-![Phone Home carousel and Continue watching](Home-254-phone.jpg)
+![Phone Home carousel and Continue watching](Home-prerelease-phone.jpg)
